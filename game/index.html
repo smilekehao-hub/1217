@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>角色闖關測驗</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- 載入本機的 p5.js -->
+<script src="lib/p5.min.js"></script>
+<!-- 告訴瀏覽器 "three" 和 "three/addons/" 要去上一層的 lib/ 找 -->
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+<!-- 載入主程式 -->
+<script type="module" src="sketch.js"></script>
+</body>
+</html>
